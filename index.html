@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ฝึกเขียนคำสั่งพื้นฐาน JavaScript</title>
+</head>
+<body>
+  <script>
+    // 1. การประกาศตัวแปรและการแสดงผล (const, let, console.log, document.write)
+    const touristSpot = "เขื่อนรัชชประภา (กุ้ยหลินเมืองไทย)";
+    let ticketPrice = 100;
+    let visitorCount = 7;
+
+    document.write("<h2>ยินดีต้อนรับสู่ระบบข้อมูลการเข้าชมสถานที่ท่องเที่ยว</h2>");
+    document.write("<p>สถานที่ท่องเที่ยวประจำถิ่น: " + touristSpot + "</p>");
+    document.write("<p>ราคาบัตรเข้าชม: " + ticketPrice + " บาท</p>");
+    document.write("<p>จำนวนผู้เข้าชม: " + visitorCount + " คน</p>");
+
+    console.log("=== 1. ข้อมูลพื้นฐาน ===");
+    console.log("สถานที่ท่องเที่ยว:", touristSpot);
+    console.log("ราคาบัตรเข้าชม:", ticketPrice);
+    console.log("จำนวนผู้เข้าชม:", visitorCount);
+
+    // 2. การคำนวณด้วยตัวดำเนินการ (Operators)
+    let totalPrice = ticketPrice * visitorCount;
+    let remainderGroup3 = visitorCount % 3;
+
+    document.write("<h3>ผลการคำนวณค่าใช้จ่ายและการจัดกลุ่ม</h3>");
+    document.write("<p>ราคารวมทั้งหมด: " + totalPrice + " บาท</p>");
+    document.write("<p>เศษจากการแบ่งกลุ่มนักท่องเที่ยวกลุ่มละ 3 คน: " + remainderGroup3 + " คน</p>");
+
+    console.log("=== 2. การคำนวณ ===");
+    console.log("ราคารวมทั้งหมด:", totalPrice);
+    console.log("เศษจากการแบ่งกลุ่มละ 3 คน:", remainderGroup3);
+
+    // 3. การตรวจสอบเงื่อนไข (if-else)
+    let age = 20;
+
+    document.write("<h3>การตรวจสอบสิทธิ์บัตรเข้าชม</h3>");
+    document.write("<p>อายุนักท่องเที่ยว: " + age + " ปี</p>");
+
+    if (age >= 18) {
+      document.write("<p>สามารถซื้อบัตรราคาผู้ใหญ่ได้</p>");
+      console.log("สิทธิ์บัตร (age =", age, "): สามารถซื้อบัตรราคาผู้ใหญ่ได้");
+    } else {
+      document.write("<p>ได้รับสิทธิ์ส่วนลดราคาเด็ก/นักเรียน</p>");
+      console.log("สิทธิ์บัตร (age =", age, "): ได้รับสิทธิ์ส่วนลดราคาเด็ก/นักเรียน");
+    }
+
+    // 4. การทำซ้ำด้วยคำสั่งวนลูป (for)
+    document.write("<h3>รายชื่อรอบการเข้าชมสถานที่ท่องเที่ยว</h3>");
+    console.log("=== 4. รอบการเข้าชม ===");
+
+    for (let i = 1; i <= 5; i++) {
+      let roundText = "รอบการเข้าชมที่ " + i;
+      document.write("<p>" + roundText + "</p>");
+      console.log(roundText);
+    }
+  </script>
+</body>
+</html>
